@@ -1,0 +1,183 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/*  */
+:root {
+  --font-epilogue: "Epilogue", sans-serif;
+  --font-instrument: "Instrument_Serif", serif;
+  --font-bricolage: "Bricolage_Grotesque", sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.word-space {
+  word-spacing: 8px;
+}
+
+.heroSection__text_color {
+  background: linear-gradient(180deg, #fff -22.45%, #330006 211.73%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.card-shadow {
+  box-shadow: 8px 8px 48px -8px rgba(0, 0, 0, 0.12);
+}
+
+.epilogue {
+  font-family: var(--font-epilogue);
+}
+.instrument {
+  font-family: var(--font-instrument);
+}
+.bricolage {
+  font-family: var(--font-bricolage);
+}
+
+.footer__journey_background {
+  background: linear-gradient(
+    148deg,
+    #ff3530 -1.03%,
+    #330006 33.8%,
+    #330006 68.64%,
+    #ff3530 103.48%
+  );
+}
+.navbar__style {
+  border-radius: 24px;
+  border: 1px solid var(--Neutral-Color-200, #e0e1e6);
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+}
+@layer components {
+  .app-layout {
+    @apply px-4 max-w-[1280px] mx-auto;
+  }
+  .section-layout {
+    @apply px-4 sm:px-8 md:px-20  max-w-[1280px] mx-auto;
+  }
+  .nav-layout {
+    @apply p-4 max-w-[813px] mx-auto;
+  }
+  .hero-layout {
+    @apply max-w-[1280px] px-0 sm:px-20 md:px-20 lg:px-20 mx-auto;
+  }
+  .btn-primary {
+    @apply bg-primary-main text-white px-8 py-4 font-bold text-h6-lg leading-[120%] rounded-2xl;
+  }
+  .btn-secondary {
+    @apply bg-primary-lightest text-primary-darkest px-8 py-4 font-bold text-h6-lg leading-[120%] rounded-2xl;
+  }
+  .btn-default {
+    @apply bg-white border px-8 py-4 font-bold text-h6-lg leading-[120%] rounded-2xl;
+  }
+}
+
+.linear_gradient__bg {
+  background: linear-gradient(202deg, #fff 0%, #ffebed 50%, #fff 100%);
+}
+.contact_us__card {
+  background: radial-gradient(
+    64.46% 230.92% at 100% 100%,
+    rgba(255, 255, 255, 0) 0%,
+    #ffffff 100%
+  );
+  /* background: radial-gradient(239.75% 79.84% at 100% 100%, rgba(255, 255, 255, 0.00) 0%, #FFF 100%); */
+}
+.contact_card {
+  border-radius: 32px;
+  background: #fff;
+  box-shadow: 8px 8px 48px -8px rgba(0, 0, 0, 0.12);
+}
+.card_shadow {
+  box-shadow: 8px 8px 48px -8px rgba(0, 0, 0, 0.12);
+}
+.slide-in {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  background: #000;
+  z-index: 99999;
+  transform-origin: bottom;
+}
+.slide-out {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  background: #000;
+  z-index: 99999;
+  transform-origin: top;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* For Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* ============================================================
+   PAPER EDITORIAL SYSTEM (redesign)
+   Ink on paper, red as a print accent. Content-forward.
+   ============================================================ */
+:root {
+  --paper: #f3f1ec;
+  --ink: #141412;
+  --ink-soft: #45443f;
+  --red: #ff3530;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-epilogue);
+}
+
+.mono {
+  font-family: ui-monospace, "SF Mono", "Roboto Mono", monospace;
+}
+
+.text-ink { color: var(--ink); }
+.text-ink-soft { color: var(--ink-soft); }
+.bg-paper { background: var(--paper); }
+.bg-ink { background: var(--ink); }
+.border-ink { border-color: var(--ink); }
+
+/* Catalog row hover — invert to ink */
+.row-invert {
+  transition: background 0.16s ease, color 0.16s ease;
+}
+.row-invert:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.row-invert:hover .row-dim {
+  color: var(--paper);
+  opacity: 0.65;
+}
+
+/* Editorial underline link */
+.link-rule {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1.5px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+.link-rule:hover {
+  color: var(--red);
+}

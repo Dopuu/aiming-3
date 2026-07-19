@@ -1,0 +1,30 @@
+
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="40" height="40" fill="#F5F5F5"/>
+<g id="Home">
+<path d="M-1503 -3002C-1503 -3003.1 -1502.1 -3004 -1501 -3004H3313C3314.1 -3004 3315 -3003.1 3315 -3002V5764C3315 5765.1 3314.1 5766 3313 5766H-1501C-1502.1 5766 -1503 5765.1 -1503 5764V-3002Z" fill="#E0E1E6"/>
+<path d="M-1501 -3003H3313V-3005H-1501V-3003ZM3314 -3002V5764H3316V-3002H3314ZM3313 5765H-1501V5767H3313V5765ZM-1502 5764V-3002H-1504V5764H-1502ZM-1501 5765C-1501.55 5765 -1502 5764.55 -1502 5764H-1504C-1504 5765.66 -1502.66 5767 -1501 5767V5765ZM3314 5764C3314 5764.55 3313.55 5765 3313 5765V5767C3314.66 5767 3316 5765.66 3316 5764H3314ZM3313 -3003C3313.55 -3003 3314 -3002.55 3314 -3002H3316C3316 -3003.66 3314.66 -3005 3313 -3005V-3003ZM-1501 -3005C-1502.66 -3005 -1504 -3003.66 -1504 -3002H-1502C-1502 -3002.55 -1501.55 -3003 -1501 -3003V-3005Z" fill="black" fill-opacity="0.1"/>
+<g id="Desktop(lg)(&#62;1280)" clip-path="url(#clip0_19_438)">
+<rect width="1920" height="6632" transform="translate(-1423 -2924)" fill="white"/>
+<g id="Why Us Section">
+<rect x="-1423" y="-964" width="1920" height="1212" rx="120" fill="#1C2024"/>
+<g id="Frame 78">
+<g id="Frame 126">
+<g id="Card">
+<rect x="-451" y="-48" width="628" height="136" rx="48" fill="#FF3530"/>
+<g id="Frame">
+<path id="Vector" d="M28.3333 11.6667L10 30" stroke="#F9F9FB" stroke-width="3.5" stroke-linecap="round"/>
+<path id="Vector_2" d="M18.3333 10.2192C18.3333 10.2192 27.7225 9.42771 29.1475 10.8526C30.5723 12.2774 29.7807 21.6667 29.7807 21.6667" stroke="#F9F9FB" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_19_438">
+<rect width="1920" height="6632" fill="white" transform="translate(-1423 -2924)"/>
+</clipPath>
+</defs>
+</svg>
